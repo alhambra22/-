@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "description": "한국 화장품 표시·광고 금지표현 탐지용 규칙 데이터(적발사례 기반 샘플)",
+    "note": "실제 집행 시 최신 화장품법/식약처 가이드라인 및 법률 검토 필요"
+  },
+  "rules": [
+    {
+      "id": "MEDICAL_CLAIM_001",
+      "category": "의약품 오인 우려 표현",
+      "prohibited_patterns": [
+        "치료",
+        "완치",
+        "처방",
+        "약효",
+        "염증 치료",
+        "아토피 치료",
+        "여드름 치료"
+      ],
+      "replacement_candidates": [
+        "피부 진정에 도움",
+        "피부 보습 관리에 도움",
+        "사용감 만족도"
+      ],
+      "violation_case_examples": [
+        "아토피 완치 크림",
+        "여드름 치료 화장품",
+        "염증 치료에 탁월"
+      ]
+    },
+    {
+      "id": "ABSOLUTE_CLAIM_001",
+      "category": "절대적/단정적 표현",
+      "prohibited_patterns": [
+        "100%",
+        "완벽",
+        "부작용 없음",
+        "무조건",
+        "영구적",
+        "즉시 효과",
+        "기적"
+      ],
+      "replacement_candidates": [
+        "인체적용시험에서 개선 경향 확인",
+        "개인차가 있을 수 있음",
+        "일정 기간 사용 시 개선에 도움"
+      ],
+      "violation_case_examples": [
+        "100% 주름 제거",
+        "부작용 없는 기적의 세럼",
+        "즉시 효과 보장"
+      ]
+    },
+    {
+      "id": "MISLEADING_AUTH_001",
+      "category": "허위 인증/추천 오인 표현",
+      "prohibited_patterns": [
+        "정부인증",
+        "식약처 인증",
+        "의사 추천",
+        "전문의 보증",
+        "공식 치료제"
+      ],
+      "replacement_candidates": [
+        "기능성 화장품 심사(또는 보고) 완료",
+        "자사 품질 기준 시험 완료",
+        "피부 자극 테스트 완료"
+      ],
+      "violation_case_examples": [
+        "식약처 인증 여드름 치료제",
+        "의사들이 추천하는 완치 솔루션"
+      ]
+    },
+    {
+      "id": "EXAGGERATION_001",
+      "category": "과장/비교 우위 표현",
+      "prohibited_patterns": [
+        "최고",
+        "업계 1위",
+        "유일",
+        "타사 대비 압도적",
+        "세계 최고"
+      ],
+      "replacement_candidates": [
+        "자사 기준 테스트에서 개선 확인",
+        "소비자 만족도 조사 결과",
+        "특정 성분 함유"
+      ],
+      "violation_case_examples": [
+        "세계 최고 미백 효과",
+        "업계 1위 주름 개선"
+      ]
+    }
+  ]
+}
